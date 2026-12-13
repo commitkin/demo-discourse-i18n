@@ -1,0 +1,47 @@
+Separate release control on macOS arm64, Ruby 3.4.7, Bundler 4.0.3.
+Consumer 8e07b23905c1b81d78e8c03285ce672c9687efc9, same spec and helper as the Linux comparison.
+For the affected run, pin i18n to 1.15.2 in a copy and run bundle install.
+For the rollback, use the original reduced Gemfile.lock with i18n 1.14.8.
+Only the i18n requirement, selected version and checksum differ between locks.
+Both commands ran with concurrent-ruby 1.3.8. Home paths shortened to ~.
+
+Affected release (RubyGems SHA-256 00f9eb62412fe593b2a65a97daa75300d37abb8f7202ec748e94b6d46a9dd1b5)
+$ bundle exec rspec spec/lib/i18n/config_spec.rb
+i18n-1.15.2 from ~/.local/share/mise/installs/ruby/3.4.7/lib/ruby/gems/3.4.0/gems/i18n-1.15.2
+concurrent-ruby-1.3.8 from ~/.local/share/mise/installs/ruby/3.4.7/lib/ruby/gems/3.4.0/gems/concurrent-ruby-1.3.8
+ruby 3.4.7 (2025-10-08 revision 7a5688e2a2) +PRISM [arm64-darwin25]
+F
+
+Failures:
+
+  1) I18n::Config does not leak an explicit locale into a new thread
+     Failure/Error: expect(other_thread_locale).to eq(:en)
+
+       expected: :en
+            got: :zh_CN
+
+       (compared using ==)
+
+       Diff:
+       @@ -1 +1 @@
+       -:en
+       +:zh_CN
+     # ./spec/lib/i18n/config_spec.rb:13:in 'block (2 levels) in <top (required)>'
+
+Finished in 0.05917 seconds (files took 0.16084 seconds to load)
+1 example, 1 failure
+
+Failed examples:
+
+rspec ./spec/lib/i18n/config_spec.rb:4 # I18n::Config does not leak an explicit locale into a new thread
+
+Rollback (RubyGems SHA-256 285778639134865c5e0f6269e0b818256017e8cde89993fdfcbfb64d088824a5)
+$ bundle exec rspec spec/lib/i18n/config_spec.rb
+i18n-1.14.8 from ~/.local/share/mise/installs/ruby/3.4.7/lib/ruby/gems/3.4.0/gems/i18n-1.14.8
+concurrent-ruby-1.3.8 from ~/.local/share/mise/installs/ruby/3.4.7/lib/ruby/gems/3.4.0/gems/concurrent-ruby-1.3.8
+ruby 3.4.7 (2025-10-08 revision 7a5688e2a2) +PRISM [arm64-darwin25]
+.
+
+Finished in 0.00626 seconds (files took 0.1875 seconds to load)
+1 example, 0 failures
+

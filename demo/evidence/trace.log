@@ -1,0 +1,222 @@
+b0fffb8ec70f9c3b9d0e0b9162d47f0305ae2a5d
+b2041bf4edf0db431a6c61807abff06e1eb74d046512ecda7bd61dcd596d27af  ../6316c2a^/i18n-1.14.8.gem
+i18n-1.14.8 from ./6316c2a^/pkg/gems/i18n-1.14.8
+concurrent-ruby-1.3.8 from ~/.local/share/mise/installs/ruby/3.4.7/lib/ruby/gems/3.4.0/gems/concurrent-ruby-1.3.8
+ruby 3.4.7 (2025-10-08 revision 7a5688e2a2) +PRISM [arm64-darwin25]
+.
+
+Finished in 0.01788 seconds (files took 0.27173 seconds to load)
+1 example, 0 failures
+
+6316c2ac65c5a7589ba4f3ed076db85d1819e7fe
+4cf9701ec413deee7f37d2cc1640e449bf479ce85cdafd2182aa0e24735186a7  ../6316c2a/i18n-1.14.8.gem
+i18n-1.14.8 from ./6316c2a/pkg/gems/i18n-1.14.8
+concurrent-ruby-1.3.8 from ~/.local/share/mise/installs/ruby/3.4.7/lib/ruby/gems/3.4.0/gems/concurrent-ruby-1.3.8
+ruby 3.4.7 (2025-10-08 revision 7a5688e2a2) +PRISM [arm64-darwin25]
+F
+
+Failures:
+
+  1) I18n::Config does not leak an explicit locale into a new thread
+     Failure/Error: expect(other_thread_locale).to eq(:en)
+
+       expected: :en
+            got: :zh_CN
+
+       (compared using ==)
+
+       Diff:
+       @@ -1 +1 @@
+       -:en
+       +:zh_CN
+     # ./spec/lib/i18n/config_spec.rb:13:in 'block (2 levels) in <top (required)>'
+     # -e:1:in 'Kernel#load'
+     # -e:1:in '<main>'
+
+Finished in 0.0488 seconds (files took 0.18694 seconds to load)
+1 example, 1 failure
+
+Failed examples:
+
+rspec ./spec/lib/i18n/config_spec.rb:4 # I18n::Config does not leak an explicit locale into a new thread
+
+0a04c9802d373cf68b18172f672fb5d9a978e1e3
+44e997c539aeed05363cfd8f112ff69261f70773b88e6239cb377cc9c4e7c8d7  ../0a04c98/i18n-1.14.8.gem
+i18n-1.14.8 from ./0a04c98/pkg/gems/i18n-1.14.8
+concurrent-ruby-1.3.8 from ~/.local/share/mise/installs/ruby/3.4.7/lib/ruby/gems/3.4.0/gems/concurrent-ruby-1.3.8
+ruby 3.4.7 (2025-10-08 revision 7a5688e2a2) +PRISM [arm64-darwin25]
+.
+
+Finished in 0.00903 seconds (files took 0.21784 seconds to load)
+1 example, 0 failures
+
+6ef9bb26597d55268851ad0c3a65a5990867dc51
+297c47d98eb25a91255582f90711a5f65a8b35d00955baa285154117e23c6882  ../6ef9bb2/i18n-1.14.8.gem
+i18n-1.14.8 from ./6ef9bb2/pkg/gems/i18n-1.14.8
+concurrent-ruby-1.3.8 from ~/.local/share/mise/installs/ruby/3.4.7/lib/ruby/gems/3.4.0/gems/concurrent-ruby-1.3.8
+ruby 3.4.7 (2025-10-08 revision 7a5688e2a2) +PRISM [arm64-darwin25]
+F
+
+Failures:
+
+  1) I18n::Config does not leak an explicit locale into a new thread
+     Failure/Error: expect(other_thread_locale).to eq(:en)
+
+       expected: :en
+            got: :zh_CN
+
+       (compared using ==)
+
+       Diff:
+       @@ -1 +1 @@
+       -:en
+       +:zh_CN
+     # ./spec/lib/i18n/config_spec.rb:13:in 'block (2 levels) in <top (required)>'
+     # -e:1:in 'Kernel#load'
+     # -e:1:in '<main>'
+
+Finished in 0.04269 seconds (files took 0.19968 seconds to load)
+1 example, 1 failure
+
+Failed examples:
+
+rspec ./spec/lib/i18n/config_spec.rb:4 # I18n::Config does not leak an explicit locale into a new thread
+
+6ef9bb26597d55268851ad0c3a65a5990867dc51
+297c47d98eb25a91255582f90711a5f65a8b35d00955baa285154117e23c6882  ../6ef9bb2/i18n-1.14.8.gem
+i18n-1.14.8 from ./6ef9bb2/pkg/gems/i18n-1.14.8
+concurrent-ruby-1.3.8 from ~/.local/share/mise/installs/ruby/3.4.7/lib/ruby/gems/3.4.0/gems/concurrent-ruby-1.3.8
+ruby 3.4.7 (2025-10-08 revision 7a5688e2a2) +PRISM [arm64-darwin25]
+F
+
+Failures:
+
+  1) I18n::Config does not leak an explicit locale into a new thread
+     Failure/Error: expect(other_thread_locale).to eq(:en)
+
+       expected: :en
+            got: :zh_CN
+
+       (compared using ==)
+
+       Diff:
+       @@ -1 +1 @@
+       -:en
+       +:zh_CN
+     # ./spec/lib/i18n/config_spec.rb:13:in 'block (2 levels) in <top (required)>'
+     # -e:1:in 'Kernel#load'
+     # -e:1:in '<main>'
+
+Finished in 0.03491 seconds (files took 0.33236 seconds to load)
+1 example, 1 failure
+
+Failed examples:
+
+rspec ./spec/lib/i18n/config_spec.rb:4 # I18n::Config does not leak an explicit locale into a new thread
+
+78fa20aa9a4f8d3632fc5c0e146aaca73fdea098
+81f86447772b16c412d59222a507034eb726aff05b5953f7d18dac6c9ead8015  ../78fa20a/i18n-1.15.0.gem
+i18n-1.15.0 from ./78fa20a/pkg/gems/i18n-1.15.0
+concurrent-ruby-1.3.8 from ~/.local/share/mise/installs/ruby/3.4.7/lib/ruby/gems/3.4.0/gems/concurrent-ruby-1.3.8
+ruby 3.4.7 (2025-10-08 revision 7a5688e2a2) +PRISM [arm64-darwin25]
+F
+
+Failures:
+
+  1) I18n::Config does not leak an explicit locale into a new thread
+     Failure/Error: expect(other_thread_locale).to eq(:en)
+
+       expected: :en
+            got: :zh_CN
+
+       (compared using ==)
+
+       Diff:
+       @@ -1 +1 @@
+       -:en
+       +:zh_CN
+     # ./spec/lib/i18n/config_spec.rb:13:in 'block (2 levels) in <top (required)>'
+     # -e:1:in 'Kernel#load'
+     # -e:1:in '<main>'
+
+Finished in 0.04603 seconds (files took 0.2111 seconds to load)
+1 example, 1 failure
+
+Failed examples:
+
+rspec ./spec/lib/i18n/config_spec.rb:4 # I18n::Config does not leak an explicit locale into a new thread
+
+94891ca7fd503d57b00ab8abb6e8a5025b5ed284
+fdd4459d5000695158bd30612f285dbd41b8d8ca60c84a32b64ffd79757520fb  ../94891ca/i18n-1.15.0.gem
+i18n-1.15.0 from ./94891ca/pkg/gems/i18n-1.15.0
+concurrent-ruby-1.3.8 from ~/.local/share/mise/installs/ruby/3.4.7/lib/ruby/gems/3.4.0/gems/concurrent-ruby-1.3.8
+ruby 3.4.7 (2025-10-08 revision 7a5688e2a2) +PRISM [arm64-darwin25]
+F
+
+Failures:
+
+  1) I18n::Config does not leak an explicit locale into a new thread
+     Failure/Error: expect(other_thread_locale).to eq(:en)
+
+       expected: :en
+            got: :zh_CN
+
+       (compared using ==)
+
+       Diff:
+       @@ -1 +1 @@
+       -:en
+       +:zh_CN
+     # ./spec/lib/i18n/config_spec.rb:13:in 'block (2 levels) in <top (required)>'
+     # -e:1:in 'Kernel#load'
+     # -e:1:in '<main>'
+
+Finished in 0.04248 seconds (files took 0.14852 seconds to load)
+1 example, 1 failure
+
+Failed examples:
+
+rspec ./spec/lib/i18n/config_spec.rb:4 # I18n::Config does not leak an explicit locale into a new thread
+
+8beba78761637f6677fa94e26e19b50790161f78
+812f396fe93394ee9a2708d65571eeb203527cdb24051fa0e99ddc09c350c5a3  ../v1.15.2/i18n-1.15.2.gem
+i18n-1.15.2 from ./v1.15.2/pkg/gems/i18n-1.15.2
+concurrent-ruby-1.3.8 from ~/.local/share/mise/installs/ruby/3.4.7/lib/ruby/gems/3.4.0/gems/concurrent-ruby-1.3.8
+ruby 3.4.7 (2025-10-08 revision 7a5688e2a2) +PRISM [arm64-darwin25]
+F
+
+Failures:
+
+  1) I18n::Config does not leak an explicit locale into a new thread
+     Failure/Error: expect(other_thread_locale).to eq(:en)
+
+       expected: :en
+            got: :zh_CN
+
+       (compared using ==)
+
+       Diff:
+       @@ -1 +1 @@
+       -:en
+       +:zh_CN
+     # ./spec/lib/i18n/config_spec.rb:13:in 'block (2 levels) in <top (required)>'
+     # -e:1:in 'Kernel#load'
+     # -e:1:in '<main>'
+
+Finished in 0.04231 seconds (files took 0.26849 seconds to load)
+1 example, 1 failure
+
+Failed examples:
+
+rspec ./spec/lib/i18n/config_spec.rb:4 # I18n::Config does not leak an explicit locale into a new thread
+
+9412cf7f0daf4c7db4c9c7540ae554ee0ac6ca74
+94f2cc7615d27585a6b4fae1b6f63f73e66636bf24dd80040d50098af2113f2d  ../v1.14.8/i18n-1.14.8.gem
+i18n-1.14.8 from ./v1.14.8/pkg/gems/i18n-1.14.8
+concurrent-ruby-1.3.8 from ~/.local/share/mise/installs/ruby/3.4.7/lib/ruby/gems/3.4.0/gems/concurrent-ruby-1.3.8
+ruby 3.4.7 (2025-10-08 revision 7a5688e2a2) +PRISM [arm64-darwin25]
+.
+
+Finished in 0.01647 seconds (files took 0.23686 seconds to load)
+1 example, 0 failures
+

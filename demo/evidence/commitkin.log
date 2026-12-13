@@ -1,0 +1,102 @@
+Commitkin App 2043789, check 151110576708 on commitkin/demo-i18n-discourse#1
+Consumer commitkin/demo-discourse-i18n 8e07b23905c1b81d78e8c03285ce672c9687efc9
+Workflow run 49123711148, execution 01a26fe0-85b5-7b0a-88e0-bf2c54d380a4
+Base f56dd68013b8bd3f45e6a8acef3fc101ba06a374
+PR head e64a1d35af9d684d1d38e78061d1532d63fefc45
+Proposed merge 8f3b1fbc6ea1201685b2e546446479a98ce57578
+bundle exec rspec spec/lib/i18n/config_spec.rb
+
+Actions excerpt in order (base, proposed merge, retry). Step names and timestamps removed.
+  Successfully built RubyGem
+  Name: i18n
+  Version: 1.14.8
+  File: change.gem
+Successfully installed i18n-1.14.8
+1 gem installed
+Resolving dependencies...
+Bundle complete! 7 Gemfile dependencies, 8 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+COMMITKIN_BUNDLE {"installed":"2f283dba68d94075b0ec9b748c3136e090c1e8f34b5212fdbff531e1993024ff","dependencies":"ee542058e990623790ddb9e003a96c709f1823f75d71ca8988ba80eebea27cef","artifact":"2f283dba68d94075b0ec9b748c3136e090c1e8f34b5212fdbff531e1993024ff"}
+COMMITKIN_TEST_START
+i18n-1.14.8 from /tmp/commitkin-gem-20261213-1-443a0o/gems/i18n-1.14.8
+concurrent-ruby-1.3.8 from /usr/local/bundle/gems/concurrent-ruby-1.3.8
+ruby 3.4.7 (2025-10-08 revision 7a5688e2a2) +PRISM [x86_64-linux]
+.
+
+Finished in 0.00217 seconds (files took 0.05787 seconds to load)
+1 example, 0 failures
+
+  Successfully built RubyGem
+  Name: i18n
+  Version: 1.14.8
+  File: change.gem
+Successfully installed i18n-1.14.8
+1 gem installed
+Resolving dependencies...
+Bundle complete! 7 Gemfile dependencies, 8 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+COMMITKIN_BUNDLE {"installed":"b8674091fcbe7208f3bba07afc73abc714883b8dd95a612a00a3bafd3a4f38f5","dependencies":"ee542058e990623790ddb9e003a96c709f1823f75d71ca8988ba80eebea27cef","artifact":"b8674091fcbe7208f3bba07afc73abc714883b8dd95a612a00a3bafd3a4f38f5"}
+COMMITKIN_TEST_START
+i18n-1.14.8 from /tmp/commitkin-gem-20261213-1-jkozfi/gems/i18n-1.14.8
+concurrent-ruby-1.3.8 from /usr/local/bundle/gems/concurrent-ruby-1.3.8
+ruby 3.4.7 (2025-10-08 revision 7a5688e2a2) +PRISM [x86_64-linux]
+F
+
+Failures:
+
+  1) I18n::Config does not leak an explicit locale into a new thread
+     Failure/Error: expect(other_thread_locale).to eq(:en)
+
+       expected: :en
+            got: :zh_CN
+
+       (compared using ==)
+
+       Diff:
+       @@ -1 +1 @@
+       -:en
+       +:zh_CN
+     # ./spec/lib/i18n/config_spec.rb:13:in 'block (2 levels) in <top (required)>'
+
+Finished in 0.00905 seconds (files took 0.05863 seconds to load)
+1 example, 1 failure
+
+Failed examples:
+
+rspec ./spec/lib/i18n/config_spec.rb:4 # I18n::Config does not leak an explicit locale into a new thread
+
+Successfully installed i18n-1.14.8
+1 gem installed
+Resolving dependencies...
+Bundle complete! 7 Gemfile dependencies, 8 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+COMMITKIN_BUNDLE {"installed":"b8674091fcbe7208f3bba07afc73abc714883b8dd95a612a00a3bafd3a4f38f5","dependencies":"ee542058e990623790ddb9e003a96c709f1823f75d71ca8988ba80eebea27cef","artifact":"b8674091fcbe7208f3bba07afc73abc714883b8dd95a612a00a3bafd3a4f38f5"}
+COMMITKIN_TEST_START
+i18n-1.14.8 from /tmp/commitkin-gem-20261213-1-hy16cw/gems/i18n-1.14.8
+concurrent-ruby-1.3.8 from /usr/local/bundle/gems/concurrent-ruby-1.3.8
+ruby 3.4.7 (2025-10-08 revision 7a5688e2a2) +PRISM [x86_64-linux]
+F
+
+Failures:
+
+  1) I18n::Config does not leak an explicit locale into a new thread
+     Failure/Error: expect(other_thread_locale).to eq(:en)
+
+       expected: :en
+            got: :zh_CN
+
+       (compared using ==)
+
+       Diff:
+       @@ -1 +1 @@
+       -:en
+       +:zh_CN
+     # ./spec/lib/i18n/config_spec.rb:13:in 'block (2 levels) in <top (required)>'
+
+Finished in 0.00908 seconds (files took 0.05945 seconds to load)
+1 example, 1 failure
+
+Failed examples:
+
+rspec ./spec/lib/i18n/config_spec.rb:4 # I18n::Config does not leak an explicit locale into a new thread
+
